@@ -124,15 +124,4 @@ Bank-Management-System/
 - GUI version using Qt or web frontend
 - Admin dashboard for analytics
 
----
 
-## 📄 License
-
-This project is open-source and free to use under the MIT License.
-<hr>
-<img src="BankSystem_1.jpg">
-<hr>
-<img src="BankSystem_2.jpg">
-<hr>
-<img src="BankSystem_3.jpg">
-<hr>
